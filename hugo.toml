@@ -110,3 +110,8 @@ enableRobotsTXT = true
 	[services.googleAnalytics]
 		id = 'G-88FDMJCQ1E'
 
+[search]
+  enable = true
+  fragments = true
+  [[search.includes]]
+    kind = '{page}'

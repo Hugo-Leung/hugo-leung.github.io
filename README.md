@@ -11,7 +11,7 @@ The content under `content/` is licensed under CC-BY-NC-ND-4.0, unless otherwise
 
 To build this website, install:
 
-- [Hugo](https://gohugo.io/) 0.146.0 or newer
+- [Hugo](https://gohugo.io/) 0.172.0 or newer
 - [Dart Sass](https://sass-lang.com/dart-sass/)
 - Node.js and [npm](https://www.npmjs.com/)
 - Git submodule
