@@ -2,13 +2,14 @@
 title: Large Acceptance Detector (LAD) in Hall C
 description: Study of neutron structure modification using tagged spectator protons.
 date: "2026-08-12T11:53:39-04:00"
-jobDate: 2024-present
-work: [LAD]
 tags: ["Jefferson Lab", "Hall C", "DIS", "LAD"]
-thumbnail: lad/LAD_exp.png
-projectUrl:
+params:
+  jobDate: 2024-present
+  work: [LAD]
+  thumbnail: lad/LAD_exp.png
+  projectUrl:
 math: false
-lastmod: "2026-11-18T16:07:51.462Z"
+lastmod: "2026-12-17T20:15:56.503Z"
 ---
 
 ## Overview

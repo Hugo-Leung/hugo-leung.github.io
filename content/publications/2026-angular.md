@@ -2,12 +2,13 @@
 title: Measurements of Angular Distributions of Drell-Yan Dimuons in \(p+p\) and \(p+d\) Interactions at 120 GeV/\(c\)
 description: "Preprint on the angular distribution of Drell-Yan Dimuons"
 date: "2026-02-02T17:24:33-05:00"
-jobDate: "2026-01-23"
-work: [SeaQuest]
 tags: [Drell-Yan]
-citation: "K. Nagai et al (SeaQuest Collaboration), arXiv: 2601.16410 [nucl-ex] (2026)"
-projectUrl: https://arxiv.org/abs/2601.16410
-lastmod: "2026-11-18T16:07:51.462Z"
+params:
+  jobDate: "2026-01-23"
+  work: [SeaQuest]
+  citation: "K. Nagai et al (SeaQuest Collaboration), arXiv: 2601.16410 [nucl-ex] (2026)"
+  projectUrl: https://arxiv.org/abs/2601.16410
+lastmod: "2026-12-17T20:15:56.503Z"
 ---
 
 ## Abstract

@@ -2,12 +2,13 @@
 title: Commissioning of GEM Detectors for the Super Bigbite Spectrometer
 description: "Preprint on the GEM Detectors for the Super Bigbite Spectrometer"
 date: "2026-11-17T11:01:28-05:00"
-jobDate: "2026-11-16"
-work: ["SBS"]
 tags: ["Jefferson Lab", "SBS", "GEM"]
-citation: "A. Rathnayake et al, arXiv: 2611.21587 [physics.ins-det] (2026)"
-projectUrl: https://arxiv.org/abs/2611.21587
-lastmod: "2026-11-18T16:07:21.572Z"
+params:
+  jobDate: "2026-11-16"
+  work: ["SBS"]
+  citation: "A. Rathnayake et al, arXiv: 2611.21587 [physics.ins-det] (2026)"
+  projectUrl: https://arxiv.org/abs/2611.21587
+lastmod: "2026-12-17T20:15:56.503Z"
 ---
 
 ## Abstract
