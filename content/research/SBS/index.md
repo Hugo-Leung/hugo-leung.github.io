@@ -7,8 +7,8 @@ params:
   jobDate: 2024-2025
   work: [SBS]
   thumbnail: sbs/sbs_gep_layout.png
-  projectUrl:
-lastmod: "2026-12-18T13:52:22.252Z"
+  projectUrl: https://www.jlab.org/physics/hall-a
+lastmod: "2026-12-18T13:53:56.062Z"
 ---
 
 ## Overview
