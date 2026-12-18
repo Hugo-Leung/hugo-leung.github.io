@@ -8,7 +8,7 @@ params:
   work: [SBS]
   thumbnail: sbs/sbs_gep_layout.png
   projectUrl: https://www.jlab.org/physics/hall-a
-lastmod: "2026-12-18T13:55:15.609Z"
+lastmod: "2026-12-18T14:38:05.089Z"
 ---
 
 ## Overview
@@ -26,4 +26,4 @@ To achieve the experiment's physics goals, the detector system must operate at h
 
 ## Detector Commissioning and Performance
 
-My work on the GEp experiment focused on the commissioning and operation of the SBS GEM tracking system. Together with students, we performed extensive cosmic-ray testing to characterize detector performance, identify low-gain GEM modules, and diagnose faulty readout electronics. Several problematic modules and electronics components were repaired or replaced before detector installation, improving the overall reliability of the tracking system. Subsequent analyses of GEp production data confirmed that the tracking system met the performance requirements of the experiment.
+My work on the GEp experiment focused on the commissioning and operation of the SBS GEM tracking system. Together with students, we performed extensive cosmic-ray testing to characterize detector performance, identify low-gain GEM modules, and diagnose faulty readout electronics. Several problematic modules and electronics components were repaired or replaced before detector installation, improving the overall reliability of the tracking system. Subsequent analyses of GEp production data confirmed that the tracking system met the performance requirements of the experiment. Part of the commissioning work is presented in [here]({{< ref "/publications/2026-SBSGEM.md" >}}).
