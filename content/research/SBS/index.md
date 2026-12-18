@@ -2,13 +2,13 @@
 title: Super Bigbite Spectrometer GEp Experiment in Hall A
 description: Measure the proton electromagnetic form factor ratio \(G_E^p/G_M^p\) at high momentum transfer using recoil polarimetry.
 date: "2026-12-17T16:45:25-05:00"
-tags: [SBS, GEP]
+tags: ["Jefferson Lab", "Hall A", "SBS", "GEP"]
 params:
   jobDate: 2024-2025
   work: [SBS]
   thumbnail: sbs/sbs_gep_layout.png
   projectUrl: https://www.jlab.org/physics/hall-a
-lastmod: "2026-12-18T13:53:56.062Z"
+lastmod: "2026-12-18T13:55:15.609Z"
 ---
 
 ## Overview
