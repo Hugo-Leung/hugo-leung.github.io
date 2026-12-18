@@ -8,7 +8,7 @@ params:
   work: [SBS]
   thumbnail: sbs/sbs_gep_layout.png
   projectUrl:
-lastmod: "2026-12-17T22:55:40.539Z"
+lastmod: "2026-12-18T13:52:22.252Z"
 ---
 
 ## Overview
@@ -19,7 +19,7 @@ Achieving this measurement requires operation at very high luminosity while main
 
 ## SBS GEM Tracking System
 
-{{< figure src="SBS_tracker.jpg" width=450px alt="Picture of SBS GEM tracker installed in Hall A for the GEp configuration." >}}
+{{< figure src="SBS_tracker.jpg" width=450px alt="Picture of SBS GEM tracker installed in Hall A for the GEp configuration." caption="Picture of SBS GEM tracker installed in Hall A for the GEp configuration.">}}
 After passing through the SBS dipole magnet, the recoil proton is reconstructed using the upstream GEM tracker. By tracking the proton trajectory before and after scattering in the analyzer, the polarization-dependent asymmetry can be measured with high precision, allowing the proton form factor ratio \(G_E^p/G_M^p\) to be extracted.
 
 To achieve the experiment's physics goals, the detector system must operate at high luminosity while maintaining excellent spatial resolution and tracking efficiency. The SBS GEM detectors were specifically designed to provide precise tracking over a large acceptance in a challenging high-rate environment, making them a critical component of the GEp recoil-polarization measurement.
