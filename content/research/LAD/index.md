@@ -8,8 +8,8 @@ params:
   work: [LAD]
   thumbnail: lad/LAD_exp.png
   projectUrl: https://www.jlab.org/physics/hall-c
-math: false
-lastmod: "2026-12-18T13:53:56.062Z"
+  math: false
+lastmod: "2026-12-22T18:09:02.463Z"
 ---
 
 ## Overview

@@ -14,8 +14,8 @@ params:
   contributions:
     - "Writing – review & editing"
     - "Validation"
-lastmod: "2026-12-17T20:15:56.503Z"
-math: false
+  math: false
+lastmod: "2026-12-22T18:09:02.463Z"
 ---
 
 ## Abstract
