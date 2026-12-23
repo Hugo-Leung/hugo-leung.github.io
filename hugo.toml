@@ -22,6 +22,7 @@ enableRobotsTXT = true
 	breadcrumb = true
 	accentColor = "#FD3519"
 	mainSections = []
+	relatedPagesLimit = 3
   	math = true
 	enableEmojiFont = false
 
