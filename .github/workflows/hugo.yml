@@ -54,12 +54,6 @@ jobs:
       contents: read
       pages: read
     runs-on: ubuntu-latest
-    container:
-      image: ghcr.io/gohugoio/hugo:latest
-      options: --user root
-    defaults:
-      run:
-        shell: sh
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -70,6 +64,37 @@ jobs:
         id: pages
         uses: actions/configure-pages@v6
         if: github.event_name != 'pull_request'
+      
+      - name: install hugo and dart-sass
+        env: 
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          case "$(uname -m)" in
+            x86_64)  HUGO_ARCH="amd64"; SASS_ARCH="x64" ;;
+            aarch64) HUGO_ARCH="arm64"; SASS_ARCH="arm64" ;;
+            *) echo "Unsupported architecture: $(uname -m)" >&2; exit 1 ;;
+            esac
+
+          gh release download \
+            --repo gohugoio/hugo \
+            --pattern "hugo_[0-9]*_linux-${HUGO_ARCH}.deb"
+          sudo apt install ./hugo*_linux-${HUGO_ARCH}.deb
+          rm hugo*_linux-${HUGO_ARCH}.deb 
+
+          gh release download \
+            --repo sass/dart-sass \
+            --pattern "dart-sass-*-linux-${SASS_ARCH}.tar.gz"
+
+          sudo tar -C /usr/local -xzf dart-sass-*-linux-${SASS_ARCH}.tar.gz
+          sudo ln -sf /usr/local/dart-sass/sass /usr/local/bin/sass 
+          rm dart-sass-*-linux-${SASS_ARCH}.tar.gz
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 'lts/*'
+          check-latest: true
+          package-manager-cache: false 
 
       - name: Get npm cache directory
         id: npm-cache-dir
