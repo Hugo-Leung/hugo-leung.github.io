@@ -7,9 +7,9 @@ params:
   jobDate: 2024-present
   work: [LAD]
   thumbnail: lad/LAD_exp.png
-  projectUrl:
-math: false
-lastmod: "2026-12-17T20:15:56.503Z"
+  projectUrl: https://www.jlab.org/physics/hall-c
+  math: false
+lastmod: "2026-12-22T18:09:02.463Z"
 ---
 
 ## Overview

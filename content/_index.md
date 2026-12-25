@@ -3,7 +3,8 @@ title: "About me"
 date: 2026-08-12T15:29:44.949Z
 lastmod: "2026-12-25T19:59:11.446Z"
 description: "Personal website of Ching Him Leung, currently a Postdoctoral Fellow at Jefferson Lab. My research focuses on precision measurements that probe the partonic structure of nucleons."
-math: false
+params:
+  math: false
 ---
 
 Hi, I’m Ching Him Leung, a Hall C Postdoctoral Fellow at Jefferson Lab. My work focuses on detector development and precision measurements that probe the partonic structure of nucleons.

@@ -2,13 +2,13 @@
 title: Super Bigbite Spectrometer GEp Experiment in Hall A
 description: Measure the proton electromagnetic form factor ratio \(G_E^p/G_M^p\) at high momentum transfer using recoil polarimetry.
 date: "2026-12-17T16:45:25-05:00"
-tags: [SBS, GEP]
+tags: ["Jefferson Lab", "Hall A", "SBS", "GEP"]
 params:
   jobDate: 2024-2025
   work: [SBS]
   thumbnail: sbs/sbs_gep_layout.png
-  projectUrl:
-lastmod: "2026-12-17T22:55:40.539Z"
+  projectUrl: https://www.jlab.org/physics/hall-a
+lastmod: "2026-12-18T14:38:05.089Z"
 ---
 
 ## Overview
@@ -19,11 +19,11 @@ Achieving this measurement requires operation at very high luminosity while main
 
 ## SBS GEM Tracking System
 
-{{< figure src="SBS_tracker.jpg" width=450px alt="Picture of SBS GEM tracker installed in Hall A for the GEp configuration." >}}
+{{< figure src="SBS_tracker.jpg" width=450px alt="Picture of SBS GEM tracker installed in Hall A for the GEp configuration." caption="Picture of SBS GEM tracker installed in Hall A for the GEp configuration.">}}
 After passing through the SBS dipole magnet, the recoil proton is reconstructed using the upstream GEM tracker. By tracking the proton trajectory before and after scattering in the analyzer, the polarization-dependent asymmetry can be measured with high precision, allowing the proton form factor ratio \(G_E^p/G_M^p\) to be extracted.
 
 To achieve the experiment's physics goals, the detector system must operate at high luminosity while maintaining excellent spatial resolution and tracking efficiency. The SBS GEM detectors were specifically designed to provide precise tracking over a large acceptance in a challenging high-rate environment, making them a critical component of the GEp recoil-polarization measurement.
 
 ## Detector Commissioning and Performance
 
-My work on the GEp experiment focused on the commissioning and operation of the SBS GEM tracking system. Together with students, we performed extensive cosmic-ray testing to characterize detector performance, identify low-gain GEM modules, and diagnose faulty readout electronics. Several problematic modules and electronics components were repaired or replaced before detector installation, improving the overall reliability of the tracking system. Subsequent analyses of GEp production data confirmed that the tracking system met the performance requirements of the experiment.
+My work on the GEp experiment focused on the commissioning and operation of the SBS GEM tracking system. Together with students, we performed extensive cosmic-ray testing to characterize detector performance, identify low-gain GEM modules, and diagnose faulty readout electronics. Several problematic modules and electronics components were repaired or replaced before detector installation, improving the overall reliability of the tracking system. Subsequent analyses of GEp production data confirmed that the tracking system met the performance requirements of the experiment. Part of the commissioning work is presented in [here]({{< ref "/publications/2026-SBSGEM.md" >}}).

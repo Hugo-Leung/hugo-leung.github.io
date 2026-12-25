@@ -5,7 +5,9 @@
     "/\\\\\\([\\s\\S]*?\\\\\\)/g", // Inline LaTeX delimited by \( and \).
     "/\\\\\\[[\\s\\S]*?\\\\\\]/g", // Display LaTeX delimited by \[ and \].
     "/\\$\\$[\\s\\S]*?\\$\\$/g", // Display math delimited by $$.
-    "/(?<!\\$)\\$(?!\\$)[\\s\\S]*?(?<!\\$)\\$(?!\\$)/g" // Inline math delimited by single $.
+    "/(?<!\\$)\\$(?!\\$)[\\s\\S]*?(?<!\\$)\\$(?!\\$)/g", // Inline math delimited by single $.
+    "/\\{\\{<[\\s\\S]*?>\\}\\}/g", // Hugo angle shortcodes: {{< ... >}}
+    "/\\{\\{%[\\s\\S]*?%\\}\\}/g" // Hugo percent shortcodes: {{% ... %}}
   ],
   "words": [
     "antiquark",
