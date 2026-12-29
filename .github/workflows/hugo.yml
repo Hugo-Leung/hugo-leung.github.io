@@ -89,6 +89,11 @@ jobs:
           sudo ln -sf /usr/local/dart-sass/sass /usr/local/bin/sass 
           rm dart-sass-*-linux-${SASS_ARCH}.tar.gz
 
+          hugo version
+          sass --version
+
+          hugo env
+
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
@@ -112,6 +117,7 @@ jobs:
         run: |
           if [ -f package-lock.json ] || [ -f npm-shrinkwrap.json ]; then
             npm ci --omit=dev
+            npm ll
           fi
       - name: Build with Hugo
         env:
