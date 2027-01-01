@@ -50,6 +50,19 @@ defaults:
 jobs:
   # Build job
   build:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (
+        github.event_name == 'pull_request' &&
+        !startsWith(github.event.pull_request.title, 'chore(deps-dev)') &&
+        !contains(github.head_ref, 'development-dependencies')
+      ) ||
+      (
+        github.event_name == 'push' &&
+        !startsWith(github.event.head_commit.message, 'chore(deps-dev)') &&
+        !contains(github.event.head_commit.message, 'development-dependencies')
+      )
+
     permissions:
       contents: read
       pages: read

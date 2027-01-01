@@ -9,6 +9,10 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    commit-message:
+      prefix: "ci"
+      include: "scope" 
+      
   - package-ecosystem: "npm"
     # The root npm workspace includes packages/hugoautogen from hugo mod npm pack.
     directory: "/"
@@ -17,9 +21,18 @@ updates:
     schedule:
       interval: "weekly"
     allow:
-      - dependency-type: "production"
-        update-types:
+      - update-types:
           - "version-update:semver-minor"
           - "version-update:semver-patch"
           - "version-update:semver-major"
     versioning-strategy: increase-if-necessary
+    commit-message:
+      # Prefix all commit messages with "npm: "
+      prefix: "build" # Produces "build(deps): ..."
+      prefix-development: "chore" # Produces "chore(deps-dev): ..."
+      include: "scope"
+    groups:
+      production-dependencies:
+        dependency-type: "production"
+      development-dependencies:
+        dependency-type: "development"
