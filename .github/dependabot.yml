@@ -25,7 +25,7 @@ updates:
           - "version-update:semver-minor"
           - "version-update:semver-patch"
           - "version-update:semver-major"
-    versioning-strategy: increase-if-necessary
+    versioning-strategy: lockfile-only 
     commit-message:
       # Prefix all commit messages with "npm: "
       prefix: "build" # Produces "build(deps): ..."
